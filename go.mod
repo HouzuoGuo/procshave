@@ -1,6 +1,6 @@
 module github.com/HouzuoGuo/procshave
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/charmbracelet/bubbletea v0.25.0
@@ -27,9 +27,9 @@ require (
 	github.com/prometheus/common v0.49.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/tklauser/numcpus v0.7.0 // indirect
-	golang.org/x/sync v0.6.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.18.0 // indirect
 	golang.org/x/term v0.18.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 )
